@@ -1,0 +1,33 @@
+<!-- LABEL: HTML (index.html) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>World Jumper: 5 Realms Adventure by Hazza Alcos</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js"></script>
+</head>
+<body>
+  <div id="game-shell">
+    <div id="top-hud">
+      <span>LAND: <b id="hud-land">1. Forest Land</b></span>
+      <span>LEVEL: <b id="hud-level">1 / 5</b></span>
+      <span>COINS: <b id="hud-coins">0</b></span>
+      <span>SCORE: <b id="hud-score">0</b></span>
+      <span>LIVES: <b id="hud-lives">3</b></span>
+    </div>
+
+    <div id="phaser-container"></div>
+
+    <div id="bottom-help">
+      <b>A / D</b> or <b>◀ / ▶</b> = Walk &nbsp;|&nbsp;
+      <b>W / Space / ▲</b> = Jump &nbsp;|&nbsp;
+      <b>Portal</b> = Next Land &nbsp;|&nbsp;
+      <b>R</b> = Restart
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
